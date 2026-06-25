@@ -1,0 +1,15 @@
+# Python Environment
+env/
+__pycache__/
+*.pyc
+
+# Heavy Weights & Logs
+best.pt
+yolov8n.pt
+compliance_logs.csv
+
+# Keep the ONNX model, ignore the rest
+*.pt
+
+# OS Files
+.DS_Store
